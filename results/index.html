@@ -111,6 +111,22 @@ h2{margin:8px 0 12px;font-size:clamp(28px,3.8vw,46px);line-height:1.02;letter-sp
 .ask .alt b{color:var(--off)}
 .ask .due{display:inline-block;background:var(--off);color:var(--brown);font-weight:600;border-radius:99px;padding:8px 16px;font-size:15px;margin-top:4px}
 
+/* month two */
+.plan{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:34px}
+.prow{background:var(--card);display:grid;grid-template-columns:110px minmax(0,1fr) 210px;gap:18px;padding:16px 20px;align-items:center}
+.prow .pd{font-family:var(--mono);font-size:13px;color:var(--mute)}
+.prow .pt b{display:block;font-size:17px;letter-spacing:-.01em;line-height:1.3}
+.prow .pt span{display:block;font-size:14px;color:var(--mute);margin-top:3px;line-height:1.45}
+.prow .pw{font-size:13px;color:var(--mute);line-height:1.4;text-align:right}
+.prow .pw b{display:block;font-family:var(--mono);font-size:22px;font-weight:500;color:var(--ink)}
+.phones{display:grid;grid-template-columns:repeat(3,300px);gap:30px;justify-content:space-between}
+.phones figure{margin:0;display:grid;gap:12px;justify-items:center}
+.phone{background:#111;border-radius:40px;padding:10px;width:300px;box-shadow:0 18px 40px rgba(27,21,18,.16)}
+.phone .scr{position:relative;overflow:hidden;background:#FFF8EF;height:600px;border-radius:30px}
+.phone iframe{position:absolute;top:0;left:0;border:0;width:375px;height:804px;transform:scale(.7467);transform-origin:0 0;background:#FFF8EF}
+.phones figcaption{font-size:14px;color:var(--mute);text-align:center;display:grid;gap:2px}
+.phones figcaption b{color:var(--ink);font-family:var(--mono);font-weight:500;font-size:13px}
+.phones figcaption a{font-size:13px;font-weight:600;color:var(--ink);margin-top:4px}
 /* next */
 .next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .next div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
@@ -131,6 +147,11 @@ footer a{color:var(--off)}
   .unsubs b{order:2;font-size:18px}
   .unsubs span{margin-top:0}
   .insights,.next{grid-template-columns:1fr}
+  .phones{grid-template-columns:repeat(3,300px);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 20px;margin:0 -20px;justify-content:start}
+  .phones figure{scroll-snap-align:center}
+  .prow{grid-template-columns:1fr;gap:4px}
+  .prow .pw{text-align:left}
+  .prow .pw b{display:inline;font-size:16px;margin-right:4px}
   .sales,.ask{grid-template-columns:1fr}
   .ask{padding:24px;gap:24px}
 }
@@ -227,14 +248,21 @@ footer a{color:var(--off)}
 </div></section>
 
 <section class="s"><div class="wrap">
-<div class="num">04 &middot; Over summer</div>
-<h2>Your list is listening. Let&#39;s keep it that way.</h2>
-<p class="lede">The holiday crowd is arriving on the coast, and your subscribers now expect to hear from you. Going quiet now hands that attention to whoever emails them next. Here&#39;s what I&#39;d send next:</p>
-<div class="next">
-  <div><span class="n">01</span><h3>Last-minute gift cards</h3><p>Your delivery cut-off has passed, but gift cards arrive by email in minutes. They suit everyone who leaves it late, and gift cards were among the most-clicked links all month.</p></div>
-  <div><span class="n">02</span><h3>Summer lunches and live music</h3><p>Chef Ben&#39;s set menu and your weekend gigs, sent to the people already planning a day down the coast.</p></div>
+<div class="num">04 &middot; Month two</div>
+<h2>Your next month is already written.</h2>
+<p class="lede">I&#39;ve built month two from what your list clicked in month one: gift cards, Jaguar Stay and long lunches. Four emails across the summer holidays. Scroll inside each phone and tap through. Every button opens the real page.</p>
+<div class="plan" role="list">
+  <div class="prow" role="listitem"><div class="pd">Thu 17 Dec</div><div class="pt"><b>Too late to post. Not too late to give.</b><span>Last-minute Foxdog and Jaguar Stay gift cards, once the post has stopped.</span></div><div class="pw"><b>188</b> gift card clicks in month one</div></div>
+  <div class="prow" role="listitem"><div class="pd">Sat 26 Dec</div><div class="pt"><b>Nowhere to be? Come to lunch.</b><span>Your week between Christmas and New Year, day by day, with the live music and a Book button on every open day.</span></div><div class="pw"><b>143</b> clicks to bookings and Chef Ben&#39;s set menu</div></div>
+  <div class="prow" role="listitem"><div class="pd">Thu 7 Jan</div><div class="pt"><b>A pool of your own this summer.</b><span>Jaguar Stay and Sip &amp; Stay, with January&#39;s long lunches to make a weekend of it.</span></div><div class="pw"><b>204</b> clicks to Jaguar Stay gift cards and rooms</div></div>
+  <div class="prow" role="listitem"><div class="pd">Thu 14 Jan</div><div class="pt"><b>Your new-year workshops</b><span>Tour &amp; Taste and the Gin Blending Workshop, for the first sessions of 2027.</span></div><div class="pw">Built next</div></div>
 </div>
-<div class="close"><p><b class="p">$750 + GST a month.</b><br>Month to month, no lock-in. Reply yes to my email and I&#39;ll put the plan on your planning page for your OK.</p></div>
+<div class="phones">
+  <figure><div class="phone"><div class="scr"><iframe src="e-gift-cards.html" title="Last-minute gift cards email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Thu 17 Dec</b>Subject: Too late for the post?<a href="e-gift-cards.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+  <figure><div class="phone"><div class="scr"><iframe src="e-this-week.html" title="This week at Foxdog email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Sat 26 Dec</b>Subject: This week at Foxdog<a href="e-this-week.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+  <figure><div class="phone"><div class="scr"><iframe src="e-stay.html" title="Jaguar Stay email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Thu 7 Jan</b>Subject: A pool of your own<a href="e-stay.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
+</div>
+<div class="close"><p><b class="p">$750 + GST a month.</b><br>Month to month, no lock-in. Reply yes by Wednesday 16 December and the gift card email goes to your list on Thursday 17 December.</p></div>
 </div></section>
 </main>
 
