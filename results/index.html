@@ -5,267 +5,265 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Month One Results: Foxdog</title>
+<title>Your first month, in numbers: Foxdog</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
   --paper:#F7F4EC; --ink:#1B1512; --brown:#3A2E25; --off:#F1EDE2; --mute:#6B5F54; --line:#DED6C8;
-  --card:#FFFDF8; --band-text:#E6DFD2; --before:#C9BCA9; --amber:#C98A2E;
+  --card:#FFFDF8; --bar:#9A5F12; --track:#EFE8DA; --band-text:#E6DFD2;
   --sans:Geist,'Helvetica Neue',Arial,sans-serif; --mono:'Geist Mono',ui-monospace,Menlo,monospace;
   color-scheme:light;
 }
 *{box-sizing:border-box}
-html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55}
-a{color:inherit}
-.wrap{max-width:1080px;margin:0 auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.55;-webkit-text-size-adjust:100%}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(18px,env(safe-area-inset-left,0px));padding-right:max(18px,env(safe-area-inset-right,0px))}
 .band{background:var(--brown);color:var(--off)}
+header .wrap{padding-block:26px 44px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--band-text)}
+h1{margin:0;font-size:clamp(34px,6.4vw,60px);line-height:.98;letter-spacing:-.035em;font-weight:600;text-wrap:balance;max-width:16ch}
+header p{margin:18px 0 0;max-width:58ch;color:var(--band-text);font-size:17px}
+.stats{margin-top:34px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(241,237,226,.18);border-radius:12px;overflow:hidden}
+.stat{background:var(--brown);padding:16px 16px 18px}
+.stat b{display:block;font-size:clamp(28px,4vw,38px);line-height:1;letter-spacing:-.03em;font-weight:600;color:#fff;font-variant-numeric:tabular-nums}
+.stat span{display:block;margin-top:8px;font-size:14px;color:var(--band-text);line-height:1.35}
+main .wrap{padding-block:52px 72px;display:grid;gap:64px}
+main .wrap > *{min-width:0}
+h2{margin:0 0 6px;font-size:clamp(24px,3.2vw,32px);letter-spacing:-.025em;font-weight:600;display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
+h2 .n{font-family:var(--mono);font-size:13px;color:var(--mute);font-weight:500}
+.lead{margin:0 0 24px;color:var(--mute);max-width:64ch}
+/* bar list */
+.bars{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 20px}
+.row{display:grid;grid-template-columns:minmax(150px,230px) minmax(0,1fr) 52px;gap:16px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row .lab{font-size:14px;line-height:1.3}
+.row .lab b{display:block;font-family:var(--mono);font-weight:500;font-size:12px;color:var(--mute)}
+.track{height:22px;background:var(--track);border-radius:4px;position:relative}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--bar);border-radius:0 4px 4px 0}
+.row .val{font-variant-numeric:tabular-nums;font-weight:600;text-align:right}
+.row:hover .fill,.row:focus-within .fill{background:#7F4E0E}
+.cap{font-size:13px;color:var(--mute);margin:10px 2px 0}
+/* email cards */
+.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:grid;grid-template-columns:150px minmax(0,1fr)}
+.card figure{margin:0;background:var(--track);border-right:1px solid var(--line)}
+.card img{display:block;width:100%;height:auto}
+.card .body{padding:16px 18px 18px}
+.when{font-family:var(--mono);font-size:12px;color:var(--mute);letter-spacing:.02em}
+.card h3{margin:4px 0 12px;font-size:17px;line-height:1.25;letter-spacing:-.01em}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.nums div{background:var(--paper);border-radius:8px;padding:7px 9px}
+.nums b{display:block;font-size:18px;letter-spacing:-.02em;font-variant-numeric:tabular-nums;line-height:1.1}
+.nums span{font-size:12px;color:var(--mute)}
+.card p{margin:0 0 8px;font-size:14px;line-height:1.45}
+.card p:last-child{margin-bottom:0}
+.card p em{font-style:normal;font-weight:600}
+.best{outline:2px solid var(--bar);outline-offset:-2px}
+.flag{display:inline-block;font-size:11px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--bar);border-radius:99px;padding:2px 8px;margin-left:6px;vertical-align:2px}
+.note{background:var(--off);border:1px solid var(--line);border-radius:12px;padding:16px 18px;font-size:14px;color:var(--mute);margin-top:18px;max-width:78ch}
+.note b{color:var(--ink)}
+/* learned */
+.learn{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;counter-reset:l}
+.learn div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.learn h3{margin:0 0 8px;font-size:18px;letter-spacing:-.015em;line-height:1.25}
+.learn h3::before{counter-increment:l;content:counter(l,decimal-leading-zero);display:block;font-family:var(--mono);font-size:12px;font-weight:500;color:var(--bar);margin-bottom:6px}
+.learn p{margin:0;font-size:15px}
+.welcome{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:18px;align-items:start}
+.welcome .panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+.welcome p{margin:0 0 10px}
+.welcome p:last-child{margin:0}
+.thanks{background:var(--brown);color:var(--off);border-radius:16px;padding:30px 28px}
+.thanks h2{color:#fff}
+.thanks p{margin:0 0 12px;max-width:62ch;color:var(--band-text);font-size:17px}
+.thanks p:last-child{margin:0;color:#fff;font-weight:600}
+.fine{font-size:13px;color:var(--mute);max-width:78ch}
+.fine p{margin:0 0 8px}
+footer .wrap{padding-block:16px;display:flex;flex-wrap:wrap;gap:6px 18px;justify-content:space-between;font-size:13px;color:var(--band-text)}
 
-/* header */
-.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-block:22px}
-.top small{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#D9D1C2}
-.lockup{display:flex;align-items:center;gap:16px;color:var(--off)}
-.lockup .x{font-size:20px;font-weight:300;color:#BFB4A3}
-.lockup img{display:block;height:22px;width:auto;filter:brightness(0) invert(94%) sepia(8%) saturate(250%)}
-.hero .wrap{padding-block:18px 64px}
-.kick{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#BFB4A3;margin:0 0 14px}
-h1{margin:0;font-size:clamp(40px,7vw,86px);line-height:.93;letter-spacing:-.035em;text-transform:uppercase;font-weight:600;max-width:13ch;text-wrap:balance}
-.hero p.sub{margin:22px 0 0;max-width:58ch;font-size:18px;line-height:1.6;color:var(--band-text)}
-.hero p.sub b{color:var(--off);font-weight:600}
-.tiles{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:#5a4a3d;border-radius:18px;overflow:hidden;margin-top:44px}
-.tile{background:#43362c;padding:22px 22px 20px}
-.tile b{display:block;font-size:clamp(30px,4vw,44px);font-weight:600;letter-spacing:-.03em;line-height:1;color:var(--off);font-variant-numeric:tabular-nums}
-.tile span{display:block;margin-top:10px;font-size:14px;line-height:1.45;color:#D9D1C2}
-
-/* sections */
-section.s .wrap{padding-block:76px 0}
-.num{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-h2{margin:8px 0 12px;font-size:clamp(28px,3.8vw,46px);line-height:1.02;letter-spacing:-.03em;text-transform:uppercase;font-weight:600;max-width:20ch;text-wrap:balance}
-.lede{margin:0 0 30px;max-width:62ch;font-size:17px;line-height:1.6;color:#3d342d}
-.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px}
-.foot{margin:14px 0 0;font-size:13px;color:var(--mute);max-width:80ch}
-
-/* click-rate chart */
-.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin:0 0 18px}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
-.bars{display:grid;gap:12px;position:relative}
-.bar{display:grid;grid-template-columns:minmax(0,230px) minmax(0,1fr) 64px;gap:16px;align-items:center;border-radius:8px;padding:2px 0}
-.bar .lbl{font-size:15px;font-weight:500;line-height:1.3}
-.bar .lbl small{display:block;font-weight:400;font-size:12px;color:var(--mute);font-family:var(--mono)}
-.track{position:relative;height:26px}
-.fill{position:absolute;left:0;top:0;bottom:0;border-radius:0 4px 4px 0;min-width:4px}
-.bar.before .fill{background:var(--before)}
-.bar.tse .fill{background:var(--brown)}
-.bar .val{font-family:var(--mono);font-size:15px;font-variant-numeric:tabular-nums;text-align:right}
-.bar.tse .val{font-weight:500}
-.bar:hover{background:#F1EBDF}
-.divider{height:1px;background:var(--line);margin:6px 0}
-.best{position:absolute;top:-6px;bottom:-6px;border-left:2px dashed var(--amber);pointer-events:none}
-.best span{position:absolute;top:-22px;left:6px;font-size:12px;color:#8A5A14;white-space:nowrap;font-weight:500}
-.unsubs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:14px;overflow:hidden;margin-top:26px}
-.unsubs div{background:var(--card);padding:14px 16px}
-.unsubs b{display:block;font-family:var(--mono);font-size:22px;font-weight:500;font-variant-numeric:tabular-nums}
-.unsubs span{font-size:13px;color:var(--mute);line-height:1.35;display:block;margin-top:4px}
-.unsubs .was b{color:var(--mute)}
-
-/* demand chart */
-.demand{display:grid;gap:10px}
-.drow{display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr) 52px;gap:16px;align-items:center;border-radius:8px}
-.drow:hover{background:#F1EBDF}
-.drow .lbl{font-size:15px;font-weight:500;line-height:1.3}
-.drow .lbl small{display:block;font-size:12px;font-weight:400;color:var(--mute)}
-.drow .fill{background:var(--brown)}
-.drow .val{font-family:var(--mono);font-size:15px;text-align:right;font-variant-numeric:tabular-nums}
-.insights{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:26px}
-.insights div{border-top:2px solid var(--brown);padding-top:12px;font-size:15px;line-height:1.5;color:#3d342d}
-.insights b{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
-
-/* sales */
-.sales{display:grid;grid-template-columns:1fr 1fr;gap:18px}
-.scard{border-radius:18px;padding:24px;display:grid;gap:10px;align-content:start}
-.scard.seen{background:var(--card);border:1px solid var(--line)}
-.scard.yours{background:repeating-linear-gradient(135deg,#F1EBDF 0 10px,#EBE3D4 10px 20px);border:1px dashed #B9AC98}
-.scard .k{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
-.scard .big{font-size:clamp(36px,5vw,52px);font-weight:600;letter-spacing:-.04em;line-height:1;font-variant-numeric:tabular-nums}
-.scard p{margin:0;font-size:15px;line-height:1.5;color:#3d342d}
-.scard ul{margin:4px 0 0;padding:0;list-style:none;display:grid;gap:8px}
-.scard li{display:flex;justify-content:space-between;gap:12px;font-size:15px;border-bottom:1px solid rgba(58,46,37,.15);padding-bottom:8px}
-.scard li:last-child{border-bottom:0}
-.scard li b{font-family:var(--mono);font-weight:500;white-space:nowrap}
-.meter{margin-top:22px}
-.meter .rail{position:relative;height:16px;border-radius:99px;background:repeating-linear-gradient(135deg,#EFE8DB 0 8px,#E6DDCC 8px 16px);overflow:hidden;border:1px solid var(--line)}
-.meter .done{position:absolute;left:0;top:0;bottom:0;background:var(--brown);border-radius:99px}
-.meter .ends{display:flex;justify-content:space-between;font-size:13px;color:var(--mute);margin-top:8px;gap:12px}
-.meter .ends b{color:var(--ink);font-weight:600}
-
-/* ask */
-.ask{background:var(--brown);color:var(--off);border-radius:24px;padding:32px;display:grid;grid-template-columns:1.1fr 1fr;gap:36px}
-.ask h3{margin:0 0 8px;font-size:26px;letter-spacing:-.02em;line-height:1.1}
-.ask p{margin:0 0 14px;color:var(--band-text);font-size:16px;line-height:1.6}
-.ask ol{margin:0;padding:0;list-style:none;counter-reset:a;display:grid;gap:12px}
-.ask li{counter-increment:a;display:grid;grid-template-columns:32px 1fr;gap:10px;font-size:15px;line-height:1.5;color:var(--band-text)}
-.ask li::before{content:counter(a);width:28px;height:28px;border-radius:50%;background:var(--off);color:var(--brown);font-weight:600;font-size:14px;display:grid;place-items:center}
-.ask li b{color:var(--off);font-weight:600;display:block}
-.ask .alt{margin-top:18px;background:#43362c;border-radius:14px;padding:14px 16px;font-size:15px;line-height:1.5;color:var(--band-text)}
-.ask .alt b{color:var(--off)}
-.ask .due{display:inline-block;background:var(--off);color:var(--brown);font-weight:600;border-radius:99px;padding:8px 16px;font-size:15px;margin-top:4px}
-
-/* month two */
-.plan{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin-bottom:34px}
-.prow{background:var(--card);display:grid;grid-template-columns:110px minmax(0,1fr) 210px;gap:18px;padding:16px 20px;align-items:center}
-.prow .pd{font-family:var(--mono);font-size:13px;color:var(--mute)}
-.prow .pt b{display:block;font-size:17px;letter-spacing:-.01em;line-height:1.3}
-.prow .pt span{display:block;font-size:14px;color:var(--mute);margin-top:3px;line-height:1.45}
-.prow .pw{font-size:13px;color:var(--mute);line-height:1.4;text-align:right}
-.prow .pw b{display:block;font-family:var(--mono);font-size:22px;font-weight:500;color:var(--ink)}
-.phones{display:grid;grid-template-columns:repeat(3,300px);gap:30px;justify-content:space-between}
-.phones figure{margin:0;display:grid;gap:12px;justify-items:center}
-.phone{background:#111;border-radius:40px;padding:10px;width:300px;box-shadow:0 18px 40px rgba(27,21,18,.16)}
-.phone .scr{position:relative;overflow:hidden;background:#FFF8EF;height:600px;border-radius:30px}
-.phone iframe{position:absolute;top:0;left:0;border:0;width:375px;height:804px;transform:scale(.7467);transform-origin:0 0;background:#FFF8EF}
-.phones figcaption{font-size:14px;color:var(--mute);text-align:center;display:grid;gap:2px}
-.phones figcaption b{color:var(--ink);font-family:var(--mono);font-weight:500;font-size:13px}
-.phones figcaption a{font-size:13px;font-weight:600;color:var(--ink);margin-top:4px}
-/* next */
-.next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-.next div{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
-.next .n{font-family:var(--mono);font-size:13px;color:var(--mute)}
-.next h3{margin:6px 0 6px;font-size:19px;letter-spacing:-.01em;line-height:1.2}
-.next p{margin:0;font-size:15px;line-height:1.5;color:#3d342d}
-.close{margin-top:22px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:center;justify-content:space-between;background:var(--off);border:1px solid var(--line);border-radius:18px;padding:20px 24px}
-.close p{margin:0;font-size:16px;line-height:1.5;max-width:60ch}
-.close b.p{font-size:24px;letter-spacing:-.02em}
-
-footer .wrap{margin-top:80px;padding-block:28px;font-size:14px;color:var(--band-text);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
-footer a{color:var(--off)}
-
+/* traced sales */
+.ledger{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.lrow{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1.25fr) 84px 92px;gap:14px;align-items:start;padding:13px 20px;border-bottom:1px solid var(--line);font-size:14px;line-height:1.4}
+.lrow:last-child{border-bottom:0}
+.lrow b{display:block;font-size:15px}
+.lrow .sm{color:var(--mute);font-size:13px}
+.lrow .g,.lrow .v{text-align:right;font-variant-numeric:tabular-nums}
+.lrow .v{font-weight:600}
+.lrow.h{font-family:var(--mono);font-size:12px;color:var(--mute);background:var(--off);padding-block:9px}
+.lrow.sub{background:var(--off);font-weight:600}
+.lrow.tot{background:var(--brown);color:#fff;font-size:16px}
+.lrow.tot .v{font-size:20px;letter-spacing:-.02em}
+.lrow.tot .sm{color:var(--band-text)}
+.meter{margin:22px 0 0}
+.rail{position:relative;height:18px;border-radius:99px;background:var(--track);overflow:visible}
+.rail .done{position:absolute;inset:0;background:var(--bar);border-radius:99px}
+.rail .mark{position:absolute;top:-5px;bottom:-5px;width:2px;background:var(--ink)}
+.ends{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:10px}
+.ends b{color:var(--ink)}
+.not{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.not div{background:var(--off);border:1px dashed #B9AC98;border-radius:12px;padding:16px 18px;font-size:14px;color:var(--mute)}
+.not b{display:block;color:var(--ink);font-size:15px;margin-bottom:4px}
+.thanks a{color:#fff}
+@media (max-width:860px){.not{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:640px){
+  .lrow{grid-template-columns:minmax(0,1fr) 84px;gap:4px 12px;padding:13px 16px}
+  .lrow > div:nth-child(2){grid-column:1;grid-row:2}
+  .lrow .g{grid-column:2;grid-row:1}
+  .lrow .v{grid-column:2;grid-row:2}
+  .lrow.h{display:none}
+  .lrow:not(.h) .g:not(:empty)::after{content:' guests';font-weight:400;color:var(--mute);font-size:13px}
+  .lrow.tot .g{display:none}
+  .lrow.tot{grid-template-columns:minmax(0,1fr) auto}
+  .lrow.tot .v{grid-row:1 / span 2;align-self:center}
+}
 @media (max-width:860px){
-  .tiles{grid-template-columns:1fr 1fr}
-  .unsubs{grid-template-columns:1fr}
-  .unsubs div{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
-  .unsubs b{order:2;font-size:18px}
-  .unsubs span{margin-top:0}
-  .insights,.next{grid-template-columns:1fr}
-  .phones{grid-template-columns:repeat(3,300px);overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 20px 20px;margin:0 -20px;justify-content:start}
-  .phones figure{scroll-snap-align:center}
-  .prow{grid-template-columns:1fr;gap:4px}
-  .prow .pw{text-align:left}
-  .prow .pw b{display:inline;font-size:16px;margin-right:4px}
-  .sales,.ask{grid-template-columns:1fr}
-  .ask{padding:24px;gap:24px}
+  .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cards,.learn,.welcome{grid-template-columns:minmax(0,1fr)}
 }
-@media (max-width:620px){
-  .bar,.drow{grid-template-columns:minmax(0,1fr) 56px;row-gap:6px}
-  .bar .lbl,.drow .lbl{grid-column:1 / -1}
-  .bar .track,.drow .track{grid-column:1}
-  .panel{padding:18px}
-  .top .wrap small{display:none}
-  .meter .ends{flex-wrap:wrap}
-  .meter .ends span:nth-child(2){order:3;width:100%}
+@media (max-width:520px){
+  .row{grid-template-columns:minmax(0,1fr) 44px;gap:6px 12px}
+  .row .lab{grid-column:1 / -1}
+  .card{grid-template-columns:112px minmax(0,1fr)}
+  .card .body{padding:14px}
+  .nums{grid-template-columns:minmax(0,1fr)}
+  .nums div{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:5px 8px}
+  .nums b{font-size:16px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-@media print{.band{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+@media print{body{background:#fff}.card,.learn div,.bars{break-inside:avoid}}
 </style>
 </head>
 <body>
 
-<header class="band top"><div class="wrap"><small>Prepared for Kellie and Leitisha</small><div class="lockup"><svg width="70" height="38" viewBox="0 0 120 64" role="img" aria-label="The Service Edit"><g font-family="Geist,Helvetica,Arial,sans-serif" font-weight="700" font-size="21" letter-spacing="-1" fill="currentColor" text-anchor="middle"><text x="60" y="19">THE</text><text x="60" y="40">SERVICE</text><text x="60" y="61">EDIT</text></g></svg><span class="x" aria-hidden="true">&times;</span><img src="../plan/img/logo-wide.png" alt="Foxdog Distillery"></div></div></header>
-
-<section class="band hero"><div class="wrap">
-<p class="kick">Month one results &middot; 9 November to 8 December 2026</p>
-<h1>Your list woke up.</h1>
-<p class="sub">In two years, your list had eight emails from Foxdog. This month it had four, and your subscribers clicked through <b>889 times</b>: more than your three full-list emails earlier this year put together.</p>
-<div class="tiles">
-  <div class="tile"><b>889</b><span>clicks to your gift cards, shop, tables and Jaguar Stay, against 610 from your three full-list emails earlier this year</span></div>
-  <div class="tile"><b>2.9%</b><span>click rate on Christmas gifting, your best full-list email of the year</span></div>
-  <div class="tile"><b>$325</b><span>in online shop orders that Mailchimp credits to these emails</span></div>
-  <div class="tile"><b>4 of 4</b><span>emails lost fewer subscribers than any full-list email earlier this year</span></div>
-</div>
-</div></section>
-
-<main>
-<section class="s"><div class="wrap">
-<div class="num">01 &middot; Against your own emails</div>
-<h2>Your best email of the year, and fewer goodbyes.</h2>
-<p class="lede">The fairest test is Foxdog against Foxdog: the same list, the same people. Christmas gifting is your best full-list email of the year, ahead of We Won! in June. The 3 December reminder was clicked least, but it still sold a bottle of Signature Vodka the same day.</p>
-<div class="panel">
-  <div class="legend" aria-hidden="true"><span><i style="background:var(--before)"></i>Your emails before this month</span><span><i style="background:var(--brown)"></i>This month</span></div>
-  <div class="bars" id="rate-bars" role="list" aria-label="Click rate by email"><div class="bar before" role="listitem" title="Lunch. Live music. Helicopters.: 0.82% clicked"><div class="lbl">Lunch. Live music. Helicopters.<small>3 June</small></div><div class="track"><div class="fill" style="width:26.2%"></div></div><div class="val">0.82%</div></div><div class="bar before" role="listitem" title="We Won!: 2.4% clicked"><div class="lbl">We Won!<small>25 June</small></div><div class="track"><div class="fill" style="width:76.6%"></div></div><div class="val">2.4%</div></div><div class="bar before" role="listitem" title="Pink Ribbon Breakfast: 1.4% clicked"><div class="lbl">Pink Ribbon Breakfast<small>13 October</small></div><div class="track"><div class="fill" style="width:44.7%"></div></div><div class="val">1.4%</div></div><div class="divider" aria-hidden="true"></div><div class="bar tse" role="listitem" title="Christmas gifting: 2.9% clicked"><div class="lbl">Christmas gifting<small>12 November</small></div><div class="track"><div class="fill" style="width:92.6%"></div></div><div class="val">2.9%</div></div><div class="bar tse" role="listitem" title="Summer at Foxdog: 2.4% clicked"><div class="lbl">Summer at Foxdog<small>19 November</small></div><div class="track"><div class="fill" style="width:76.6%"></div></div><div class="val">2.4%</div></div><div class="bar tse" role="listitem" title="Give a day at Foxdog: 2% clicked"><div class="lbl">Give a day at Foxdog<small>26 November</small></div><div class="track"><div class="fill" style="width:63.9%"></div></div><div class="val">2.0%</div></div><div class="bar tse" role="listitem" title="Last day to order for Christmas: 0.83% clicked"><div class="lbl">Last day to order for Christmas<small>3 December</small></div><div class="track"><div class="fill" style="width:26.5%"></div></div><div class="val">0.83%</div></div></div>
-  <p class="foot">Click rate is the share of people who received the email and clicked at least one link, as Mailchimp reports it.</p>
-</div>
-<div class="unsubs" aria-label="Unsubscribes per email"><div class="was"><b>206</b><span>Lunch. Live music. Helicopters. (June)</span></div><div class="was"><b>141</b><span>We Won! (June)</span></div><div class="was"><b>137</b><span>Pink Ribbon Breakfast (Oct)</span></div><div class=""><b>104</b><span>Christmas gifting</span></div><div class=""><b>77</b><span>Summer at Foxdog</span></div><div class=""><b>83</b><span>Give a day at Foxdog</span></div><div class=""><b>97</b><span>Last day to order</span></div></div>
-<p class="foot">Unsubscribes per email. Four emails in four weeks didn&#39;t push people away: every send this month lost fewer subscribers than any full-list email earlier this year.</p>
-</div></section>
-
-<section class="s"><div class="wrap">
-<div class="num">02 &middot; What they reached for</div>
-<h2>Gifting and Jaguar Stay pulled hardest.</h2>
-<p class="lede">Every button in every email is tagged, so we know exactly what people went looking for. These are clicks on each kind of link, counting each person once per link, added up across the four emails.</p>
-<div class="panel"><div class="demand" role="list" aria-label="Link clicks by destination"><div class="drow" role="listitem" title="Gift packs and the online shop: 196 clicks"><div class="lbl">Gift packs and the online shop<small>Christmas, Give a day, Last day to order</small></div><div class="track"><div class="fill" style="width:100.0%"></div></div><div class="val">196</div></div><div class="drow" role="listitem" title="Jaguar Stay gift cards: 113 clicks"><div class="lbl">Jaguar Stay gift cards<small>Christmas, Give a day, Last day to order</small></div><div class="track"><div class="fill" style="width:57.7%"></div></div><div class="val">113</div></div><div class="drow" role="listitem" title="Jaguar Stay rooms: 91 clicks"><div class="lbl">Jaguar Stay rooms<small>Christmas, Summer, Give a day</small></div><div class="track"><div class="fill" style="width:46.4%"></div></div><div class="val">91</div></div><div class="drow" role="listitem" title="Chef Ben&#x27;s $55 set menu: 87 clicks"><div class="lbl">Chef Ben&#x27;s $55 set menu<small>Summer at Foxdog</small></div><div class="track"><div class="fill" style="width:44.4%"></div></div><div class="val">87</div></div><div class="drow" role="listitem" title="Foxdog gift cards: 75 clicks"><div class="lbl">Foxdog gift cards<small>Give a day at Foxdog, Christmas</small></div><div class="track"><div class="fill" style="width:38.3%"></div></div><div class="val">75</div></div><div class="drow" role="listitem" title="Table bookings: 56 clicks"><div class="lbl">Table bookings<small>SevenRooms</small></div><div class="track"><div class="fill" style="width:28.6%"></div></div><div class="val">56</div></div><div class="drow" role="listitem" title="Order pick-up: 14 clicks"><div class="lbl">Order pick-up<small>Summer at Foxdog</small></div><div class="track"><div class="fill" style="width:7.1%"></div></div><div class="val">14</div></div></div></div>
-<div class="insights"><div><b>Gifting led the month.</b>Gift packs, Foxdog gift cards and Jaguar Stay gift cards drew 384 of the 632 clicks above.</div><div><b>Jaguar Stay is the quiet achiever.</b>It was clicked in every email: 204 clicks across gift cards and rooms, more than Foxdog gift cards and table bookings combined.</div><div><b>A price gets the click.</b>Chef Ben&#x27;s $55 set menu was the most-clicked link in the summer email. Food emails work best leading with a dish and a price.</div></div>
-</div></section>
-
-<section class="s" id="sales"><div class="wrap">
-<div class="num">03 &middot; Sales</div>
-<h2>$325 from the shop, before a single gift card or booking.</h2>
-<p class="lede">Your online shop is connected to Mailchimp, so I can see those orders. Gift cards, table bookings and Jaguar Stay go through Lightspeed, SevenRooms and Jaguar Stay&#39;s own booking site, which I can&#39;t see. Most of the clicks went there, so that&#39;s where the rest of this month&#39;s sales will be.</p>
-<div class="sales">
-  <div class="scard seen">
-    <div class="k">What I can see</div>
-    <div class="big">$325</div>
-    <p>Four online shop orders Mailchimp credits to these emails during month one, counted without shipping: three Tasting Packs, a 3 x 200mL Gin Gift Pack and a bottle of Signature Vodka.</p>
+<header class="band"><div class="wrap">
+  <div class="top"><span>Foxdog Distillery &times; The Service Edit</span><span>9 November to 8 December 2026</span></div>
+  <h1>Your first month, in numbers</h1>
+  <p>Four emails and a new welcome email in four weeks. Here&rsquo;s what each one did, the orders and bookings I can trace back to them, and what your list told us with its clicks.</p>
+  <div class="stats">
+    <div class="stat"><b>$1,546</b><span>in shop orders and table bookings traced to the emails, against the $750 to beat</span></div>
+    <div class="stat"><b>44</b><span>guests at six tables booked by people who clicked Book a table</span></div>
+    <div class="stat"><b>594</b><span>clicks through to your shop, gift cards, tables and Jaguar Stay, counting each person once per email</span></div>
+    <div class="stat"><b>7,250</b><span>people reached by each email, on average</span></div>
   </div>
-  <div class="scard yours">
-    <div class="k">Waiting on your figures</div>
-    <p>Clicks that went straight to systems only you can see:</p>
-    <ul><li><span>Jaguar Stay gift cards and rooms</span><b>204 clicks</b></li><li><span>Foxdog gift cards (Lightspeed)</span><b>75 clicks</b></li><li><span>Table bookings (SevenRooms)</span><b>56 clicks</b></li></ul>
-  </div>
-</div>
-<div class="meter" aria-label="Month one sales so far against the $750 fee">
-  <div class="rail"><div class="done" style="width:43.3%"></div></div>
-  <div class="ends"><span><b>$325</b> confirmed so far</span><span>$425 to go: your gift card, booking and Jaguar Stay sales</span><span><b>$750</b> to beat</span></div>
-</div>
-</div></section>
+</div></header>
 
-<section class="s"><div class="wrap">
-<div class="ask">
-  <div>
-    <h3>To finish your results, I just need four things.</h3>
-    <p>I&#39;ll match every sale to the email it came from, the way we agreed on your planning page: a sale counts when that customer clicked the matching button in the 7 days before they bought or booked. You&#39;ll see every matched sale line by line, so you can check each one against your own records.</p>
-    <span class="due">By Wednesday 16 December</span>
-  </div>
-  <div>
-    <ol>
-      <li><span><b>Foxdog gift cards (Lightspeed)</b>Name, email, date and amount, 9 November to 8 December.</span></li>
-      <li><span><b>Table bookings (SevenRooms)</b>Name, email, date booked and number of guests.</span></li>
-      <li><span><b>Jaguar Stay gift cards and rooms</b>Name, email, date and amount, if you&#39;re happy for them to count.</span></li>
-      <li><span><b>Your average spend per head</b>So each booked guest can be valued.</span></li>
-    </ol>
-    <div class="alt"><b>Short on time?</b> Add hello@theserviceedit.com as a reporting-only user in SevenRooms and Lightspeed, and I&#39;ll pull the reports myself.</div>
-  </div>
-</div>
-</div></section>
+<main><div class="wrap">
 
-<section class="s"><div class="wrap">
-<div class="num">04 &middot; Month two</div>
-<h2>Your next month is already written.</h2>
-<p class="lede">I&#39;ve built month two from what your list clicked in month one: gift cards, Jaguar Stay and long lunches. Four emails across the summer holidays. Scroll inside each phone and tap through. Every button opens the real page.</p>
-<div class="plan" role="list">
-  <div class="prow" role="listitem"><div class="pd">Thu 17 Dec</div><div class="pt"><b>Too late to post. Not too late to give.</b><span>Last-minute Foxdog and Jaguar Stay gift cards, once the post has stopped.</span></div><div class="pw"><b>188</b> gift card clicks in month one</div></div>
-  <div class="prow" role="listitem"><div class="pd">Sat 26 Dec</div><div class="pt"><b>Nowhere to be? Come to lunch.</b><span>Your week between Christmas and New Year, day by day, with the live music and a Book button on every open day.</span></div><div class="pw"><b>143</b> clicks to bookings and Chef Ben&#39;s set menu</div></div>
-  <div class="prow" role="listitem"><div class="pd">Thu 7 Jan</div><div class="pt"><b>A pool of your own this summer.</b><span>Jaguar Stay and Sip &amp; Stay, with January&#39;s long lunches to make a weekend of it.</span></div><div class="pw"><b>204</b> clicks to Jaguar Stay gift cards and rooms</div></div>
-  <div class="prow" role="listitem"><div class="pd">Thu 14 Jan</div><div class="pt"><b>Your new-year workshops</b><span>Tour &amp; Taste and the Gin Blending Workshop, for the first sessions of 2027.</span></div><div class="pw">Built next</div></div>
-</div>
-<div class="phones">
-  <figure><div class="phone"><div class="scr"><iframe src="e-gift-cards.html" title="Last-minute gift cards email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Thu 17 Dec</b>Subject: Too late for the post?<a href="e-gift-cards.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-  <figure><div class="phone"><div class="scr"><iframe src="e-this-week.html" title="This week at Foxdog email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Sat 26 Dec</b>Subject: This week at Foxdog<a href="e-this-week.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-  <figure><div class="phone"><div class="scr"><iframe src="e-stay.html" title="Jaguar Stay email" loading="lazy" tabindex="-1"></iframe></div></div><figcaption><b>Thu 7 Jan</b>Subject: A pool of your own<a href="e-stay.html" target="_blank" rel="noopener">Open full size</a></figcaption></figure>
-</div>
-<div class="close"><p><b class="p">$750 + GST a month.</b><br>Month to month, no lock-in. Reply yes by Wednesday 16 December and the gift card email goes to your list on Thursday 17 December.</p></div>
-</div></section>
-</main>
+<section aria-labelledby="clicks-h">
+  <h2 id="clicks-h"><span class="n">01</span>Who clicked, email by email</h2>
+  <p class="lead">People who clicked at least one link in each email. Christmas gifting drew the most, and it&rsquo;s your most clicked full-list email of the year.</p>
+  <div class="bars" role="list">
+    <div class="row" role="listitem" tabindex="0" title="213 people clicked, 2.9% of 7,390 reached"><div class="lab"><b>Thu 12 Nov</b>Christmas, from Sunnyside Park</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="val">213</div></div>
+    <div class="row" role="listitem" tabindex="0" title="172 people clicked, 2.4% of 7,287 reached"><div class="lab"><b>Thu 19 Nov</b>Long lunches and live music this summer</div><div class="track"><div class="fill" style="width:80.8%"></div></div><div class="val">172</div></div>
+    <div class="row" role="listitem" tabindex="0" title="146 people clicked, 2.0% of 7,214 reached"><div class="lab"><b>Thu 26 Nov</b>A Christmas gift that isn&rsquo;t another thing</div><div class="track"><div class="fill" style="width:68.5%"></div></div><div class="val">146</div></div>
+    <div class="row" role="listitem" tabindex="0" title="63 people clicked, 0.88% of 7,124 reached"><div class="lab"><b>Thu 3 Dec</b>Order by Friday 11 December for Christmas</div><div class="track"><div class="fill" style="width:29.6%"></div></div><div class="val">63</div></div>
+  </div>
+  <p class="cap">From Mailchimp on 23 December 2026. That&rsquo;s 2.9%, 2.4%, 2.0% and 0.88% of the people each email reached. Your three full-list emails earlier this year were clicked by 0.82%, 2.4% and 1.4%.</p>
+</section>
 
-<footer class="band"><div class="wrap"><span>Mel Cox &middot; Founder, The Service Edit &middot; 0492 929 667</span><span><a href="mailto:hello@theserviceedit.com">hello@theserviceedit.com</a> &middot; <a href="https://theserviceedit.com/" target="_blank" rel="noopener">theserviceedit.com</a></span></div></footer>
+<section aria-labelledby="emails-h">
+  <h2 id="emails-h"><span class="n">02</span>The four emails</h2>
+  <p class="lead">Each one as it landed in inboxes, with what people clicked and what followed in your shop and your booking system.</p>
+  <div class="cards">
+
+    <article class="card best"><figure><img src="img/email-1.jpg" alt="The top of the 12 November email: A bottle of Sunnyside Park under the tree" loading="lazy"></figure><div class="body">
+      <div class="when">Thursday 12 November <span class="flag">Most clicked</span></div><h3>Christmas, from Sunnyside Park</h3>
+      <div class="nums"><div><b>18.5%</b><span>opened</span></div><div><b>213</b><span>clicked</span></div><div><b>104</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> the Jaguar Stay gift card (73 people), your gift packs (51), Jaguar Stay rooms (35) and the 4 x 50mL Tasting Pack (22).</p>
+      <p><em>Afterwards:</em> a Tasting Pack was ordered online that night. One reader clicked Book a table at 9:44pm and had a table for four booked a minute later.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-2.jpg" alt="The top of the 19 November email: Long lunches, live music" loading="lazy"></figure><div class="body">
+      <div class="when">Thursday 19 November</div><h3>Long lunches and live music this summer</h3>
+      <div class="nums"><div><b>14.9%</b><span>opened</span></div><div><b>172</b><span>clicked</span></div><div><b>77</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> Chef Ben&rsquo;s set menu (87 people), Book a table (35), Jaguar Stay rooms (35) and pick-up ordering (14).</p>
+      <p><em>Afterwards:</em> four tables and 36 guests, booked by people who clicked Book a table. Three booked within minutes of clicking. The fourth was a group of 25 for Saturday 5 December.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-3.jpg" alt="The top of the 26 November email: Give a day at Foxdog" loading="lazy"></figure><div class="body">
+      <div class="when">Thursday 26 November</div><h3>A Christmas gift that isn&rsquo;t another thing</h3>
+      <div class="nums"><div><b>15.5%</b><span>opened</span></div><div><b>146</b><span>clicked</span></div><div><b>83</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> Foxdog gift cards (74 people), the Jaguar Stay gift card (31) and the 4 x 50mL Tasting Pack (18).</p>
+      <p><em>Afterwards:</em> two online orders, for two Tasting Packs and a 3 x 200mL Gin Gift Pack. Your Lightspeed report doesn&rsquo;t show who bought each gift card, so none of the 74 can be counted.</p>
+    </div></article>
+
+    <article class="card"><figure><img src="img/email-4.jpg" alt="The top of the 3 December email: Friday 11 Dec, last day to order for Christmas delivery" loading="lazy"></figure><div class="body">
+      <div class="when">Thursday 3 December</div><h3>Order by Friday 11 December for Christmas</h3>
+      <div class="nums"><div><b>14.7%</b><span>opened</span></div><div><b>63</b><span>clicked</span></div><div><b>112</b><span>unsubscribed</span></div></div>
+      <p><em>Most clicked:</em> your gift packs (21 people), the Nosing Glass Gift Pack (14), the Tasting Pack (10) and the Jaguar Stay gift card (10).</p>
+      <p><em>Afterwards:</em> a bottle of Signature Vodka sold online the same day. One reader clicked Book a table that night and booked a table for four for Saturday lunch.</p>
+    </div></article>
+
+  </div>
+</section>
+
+<section aria-labelledby="sales-h">
+  <h2 id="sales-h"><span class="n">03</span>Sales traced to the emails</h2>
+  <p class="lead">Counted the way we agreed on your planning page. Shop orders are the ones Mailchimp credits to an email, without shipping. A booking counts when the guest clicked Book a table in an email in the 7 days before they booked, valued at your $27.74 a head.</p>
+  <div class="ledger">
+    <div class="lrow h"><div>Email and click</div><div>What followed</div><div class="g">Guests</div><div class="v">Value</div></div>
+    <div class="lrow"><div><b>Christmas gifting</b><span class="sm">Clicked Book a table Thu 12 Nov, 9:44pm</span></div><div>Booked at 9:45pm, a minute later<br><span class="sm">Table for Sat 14 Nov, 1:00pm &middot; ref ending CDYV</span></div><div class="g">4</div><div class="v">$110.96</div></div>
+    <div class="lrow"><div><b>Summer at Foxdog</b><span class="sm">Clicked Book a table Thu 19 Nov, 8:26pm</span></div><div>Booked Tue 24 Nov through your team<br><span class="sm">Group for Sat 5 Dec, 4:30pm &middot; ref ending PYNG</span></div><div class="g">25</div><div class="v">$693.50</div></div>
+    <div class="lrow"><div><b>Summer at Foxdog</b><span class="sm">Clicked Book a table Fri 20 Nov, 10:07am</span></div><div>Booked at 10:13am, six minutes later<br><span class="sm">Table for Sat 28 Nov, 6:00pm &middot; ref ending LL3X</span></div><div class="g">4</div><div class="v">$110.96</div></div>
+    <div class="lrow"><div><b>Summer at Foxdog</b><span class="sm">Clicked Book a table Sat 21 Nov, 12:52pm</span></div><div>Booked at 12:54pm, two minutes later<br><span class="sm">Table for Sun 22 Nov, 1:00pm &middot; ref ending 6UEB</span></div><div class="g">4</div><div class="v">$110.96</div></div>
+    <div class="lrow"><div><b>Summer at Foxdog</b><span class="sm">Clicked Book a table Sun 22 Nov, 10:54am</span></div><div>Booked at 10:57am, three minutes later<br><span class="sm">Table for Wed 25 Nov, 12:30pm &middot; ref ending HHV2</span></div><div class="g">3</div><div class="v">$83.22</div></div>
+    <div class="lrow"><div><b>Last day to order</b><span class="sm">Clicked Book a table Thu 3 Dec, 8:46pm</span></div><div>Booked Sat 5 Dec, 8:23am<br><span class="sm">Table for Sat 5 Dec, 1:30pm &middot; ref ending R2EL</span></div><div class="g">4</div><div class="v">$110.96</div></div>
+    <div class="lrow sub"><div>Table bookings</div><div>6 tables, all of them came in</div><div class="g">44</div><div class="v">$1,220.56</div></div>
+    <div class="lrow"><div><b>Christmas gifting</b><span class="sm">Online shop, 12 Nov</span></div><div>4 x 50mL Tasting Pack</div><div class="g"></div><div class="v">$49.00</div></div>
+    <div class="lrow"><div><b>Give a day at Foxdog</b><span class="sm">Online shop, two orders</span></div><div>Two Tasting Packs and a 3 x 200mL Gin Gift Pack</div><div class="g"></div><div class="v">$197.00</div></div>
+    <div class="lrow"><div><b>Last day to order</b><span class="sm">Online shop, 3 Dec</span></div><div>Signature Vodka</div><div class="g"></div><div class="v">$79.00</div></div>
+    <div class="lrow sub"><div>Online shop</div><div>4 orders, without shipping</div><div class="g"></div><div class="v">$325.00</div></div>
+    <div class="lrow tot"><div>Month one</div><div><span class="sm">Shop orders and table bookings traced to the emails</span></div><div class="g"></div><div class="v">$1,545.56</div></div>
+  </div>
+  <div class="meter" aria-label="Month one traced sales of $1,545.56 against the $750 to beat">
+    <div class="rail"><div class="done"></div><div class="mark" style="left:48.5%"></div></div>
+    <div class="ends"><span><b>$750</b> was the figure to beat</span><span><b>$1,545.56</b> traced, a little over double</span></div>
+  </div>
+  <div class="not">
+    <div><b>Left out: a cancelled table</b>A table of six was booked a minute after a click on Book a table on 13 November, then cancelled. It isn&rsquo;t counted.</div>
+    <div><b>Left out: other bookings by clickers</b>One table for two was booked more than 7 days after the guest&rsquo;s last click. Three more tables (9 guests) were booked within a week of an email by people who clicked something else in it, not Book a table.</div>
+    <div><b>Left out: gift cards and Jaguar Stay</b>About $7,200 went onto Foxdog gift cards between the first email and 8 December, but Lightspeed can&rsquo;t show who bought them. No Jaguar Stay gift vouchers sold in the month.</div>
+  </div>
+  <div class="note"><b>The group of 25.</b> It&rsquo;s the biggest line, so it&rsquo;s worth checking against your own records. The guest clicked Book a table on the night of the summer email and the booking went in through your team five days later. Without it, the month still comes to $852.06.</div>
+</section>
+
+<section aria-labelledby="learn-h">
+  <h2 id="learn-h"><span class="n">04</span>What we learned</h2>
+  <p class="lead">Four weeks of sends told us a lot about your list. This is what I&rsquo;d build on.</p>
+  <div class="learn">
+    <div><h3>Bookings brought in the most</h3><p>57 people clicked Book a table across three emails, and six tables and 44 guests followed. That&rsquo;s $1,220.56 at your average spend, nearly four times what the online shop took from the same emails. Four of the six tables came from the summer email, the only one that wasn&rsquo;t about Christmas gifts.</p></div>
+    <div><h3>A dish and a price gets the click</h3><p>Chef Ben&rsquo;s set menu was the most clicked link of the whole month, with 87 people. The summer email also drove four of the six tables. Your list wants to know what&rsquo;s on and what it costs.</p></div>
+    <div><h3>Jaguar Stay: lots of interest, no sales yet</h3><p>114 people clicked through to the Jaguar Stay gift card and 91 to the rooms, and it was clicked in every email. No gift vouchers sold in the month. The interest is real, so the next step is finding what stops people on that page.</p></div>
+    <div><h3>Three gifting emails was one too many</h3><p>The 3 December reminder had the fewest clicks (63) and the most unsubscribes (112). By the fourth week your list had heard enough about Christmas gifts. Even so, every email this month lost fewer subscribers than any of your full-list emails earlier this year (137 to 206).</p></div>
+  </div>
+</section>
+
+<section aria-labelledby="welcome-h">
+  <h2 id="welcome-h"><span class="n">05</span>The welcome email, and growing your list</h2>
+  <div class="welcome">
+    <div class="panel">
+      <p>Your welcome email has been live since 12 November. Mailchimp shows three people have been through it, and two of them clicked.</p>
+      <p>Three in six weeks is the gap. 376 people unsubscribed across the four emails, so right now your list is getting smaller. Two easy places to grow it: your shop checkout doesn&rsquo;t ask buyers to join, and 94 of the 340 guests in your booking report said yes to Foxdog marketing when they booked. I&rsquo;d like to check those guests are reaching your Mailchimp list.</p>
+    </div>
+    <div class="panel">
+      <p><b>Your list, send by send</b></p>
+      <p>7,443 sent on 12 November<br>7,145 sent on 3 December<br>376 unsubscribed over the four<br>3 joined through the welcome email</p>
+    </div>
+  </div>
+</section>
+
+<section class="thanks" aria-labelledby="thanks-h">
+  <h2 id="thanks-h">Thank you, Kellie, Leitisha and Renee</h2>
+  <p>Thank you for trusting me with your list in the busiest month of your year, and for pulling these reports together in Christmas week.</p>
+  <p>Your list books tables when we give it a reason to. In the new year I&rsquo;d put bookings first: long lunches, live music and your workshops, with Jaguar Stay to make a weekend of it. Same as before, $750 + GST a month, month to month.</p>
+  <p>Merry Christmas to everyone at Sunnyside Park. Mel</p>
+</section>
+
+<section class="fine" aria-label="How to read these numbers">
+  <p><b>How to read these numbers.</b> Email figures are from Mailchimp on 23 December 2026, with its bot filter on. &ldquo;Clicked&rdquo; is the number of people who clicked at least one link, so a person who clicked twice counts once. The 26 November email went out as two sends, one with first names and one without, and they&rsquo;re added together here. All times are Sydney time.</p>
+  <p>Bookings are from the SevenRooms report you sent on 23 December, matched to Mailchimp&rsquo;s click records by email address. That report covers tables for 10 November to 8 December, so anything booked in the month for a later date isn&rsquo;t in it yet, and 142 of its 500 bookings have no email address (mostly walk-ins), so they can&rsquo;t be matched. The real figure is likely higher. Each guest is valued at the $27.74 average spend per head you gave me.</p>
+</section>
+
+</div></main>
+
+<footer class="band"><div class="wrap"><span>Mel Cox &middot; The Service Edit &middot; Perth, WA</span><span>hello@theserviceedit.com &middot; theserviceedit.com</span></div></footer>
 </body>
 </html>
