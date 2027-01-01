@@ -167,12 +167,12 @@ html{scroll-behavior:smooth}
 <header class="band"><div class="wrap">
   <div class="top"><small>Prepared for Foxdog Distillery</small><div class="mark">THE<br>SERVICE<br>EDIT</div></div>
   <h1>Your email plan</h1>
-  <p>January's four emails are ready for your OK. Read each one the way your subscribers will, approve it or send me notes, then answer a few quick questions. Everything comes straight to me, and Leitisha can approve too.</p>
+  <p>January's four emails are ready for your OK. Read each one the way your subscribers will, then approve it or send me your notes. Everything comes straight to me, and Leitisha can approve too.</p>
   <nav class="steps" aria-label="Sections">
     <a href="#plan"><b>01</b>January</a>
     <a href="#emails"><b>02</b>Emails for your OK</a>
     <a href="#results"><b>03</b>Results</a>
-    <a href="#questions"><b>04</b>Three minutes for me</a>
+    <a href="#notes"><b>04</b>Anything else?</a>
   </nav>
 </div></header>
 
@@ -252,7 +252,7 @@ html{scroll-behavior:smooth}
     <ul style="margin:0;padding-left:20px;display:grid;gap:6px;font-size:15px;line-height:1.5">
       <li><b>Shop orders:</b> Mailchimp credits each online order to the email it came from. Nothing needed from you.</li>
       <li><b>Table bookings:</b> a booking counts when the guest clicked a Book button in an email in the 7 days before they booked, valued at your $27.74 a head. At the end of the month I&#39;ll ask for your SevenRooms bookings, as I did in December.</li>
-      <li><b>Jaguar Stay:</b> the villas have an email of their own this month, so I&#39;d like to count stays too. It&#39;s one of the questions below.</li>
+      <li><b>Jaguar Stay:</b> the villas have an email of their own this month, so I&#39;d like to count stays too. I&#39;ll ask for January&#39;s Jaguar Stay bookings at the end of the month.</li>
       <li><b>Gift cards:</b> Lightspeed doesn&#39;t show who bought each card, so they can&#39;t be matched to a click. I&#39;ll report the clicks.</li>
       <li>You&#39;ll see every matched sale line by line, so you can check each one against your own records.</li>
     </ul>
@@ -270,25 +270,8 @@ html{scroll-behavior:smooth}
   <p class="note">Christmas letter: delivered to 7,012 people, figures from Mailchimp on 30 December. Its 2.4% matches Summer at Foxdog, your second most clicked email of month one.</p>
 </section>
 
-<section id="questions" aria-labelledby="q-h" class="respond">
-  <h2 id="q-h"><span class="n">04</span>Three minutes for me</h2>
-  <p class="lead">Seven quick ones, so nothing in these emails is a guess. Answer what you can and send. It comes straight to me.</p>
-  <div class="panel" style="display:grid;gap:12px">
-    <label for="qj-menu">Chef Ben&#39;s set menu<small>The lunch email says $55 a head for groups of ten or more, from the menu you sent in November. I saw $49 on your booking page in December. Which is right for January?</small><textarea id="qj-menu"></textarea></label>
-    <label for="qj-tony">Tony Jags or Tony Jaggers?<small>Your What&#39;s On page has had both. The email uses Tony Jags, as the 24 January listing does.</small><textarea id="qj-tony"></textarea></label>
-    <label for="qj-pairings">The gin pairings<small>Totum with Mandarin and citrus tonic, Sam Baker with Rosella Pink and Pacific tonic, Tony Jags with Samphire and Pacific tonic. All three are on your summer drinks menu. Happy with them?</small><textarea id="qj-pairings"></textarea></label>
-    <label for="qj-val">Sunday 14 February<small>Are you open as normal that day? Is there live music, or anything of your own planned for Valentine&#39;s? What&#39;s On stops at 7 February.</small><textarea id="qj-val"></textarea></label>
-    <label for="qj-stay">Jaguar Stay bookings<small>Could you send me January&#39;s Jaguar Stay bookings at the end of the month, with the date each was made and the guest&#39;s email? That&#39;s how I match them to the 21 and 28 January emails.</small><textarea id="qj-stay"></textarea></label>
-    <label for="qj-spend">Spend per head<small>Month one valued each booked guest at $27.74. Is that still the right figure for a summer long lunch?</small><textarea id="qj-spend"></textarea></label>
-    <label for="qj-new">Anything new for January or February?<small>A new dish, a gin release, an event, a day you&#39;re closed. Anything I should work in or around.</small><textarea id="qj-new"></textarea></label>
-    <div class="row"><button type="button" id="qa-send">Send my answers</button></div>
-    <div class="err" id="qa-err" role="alert"></div>
-  </div>
-  <div class="history" id="hist-questions" style="margin-top:12px"></div>
-</section>
-
 <section id="notes" aria-labelledby="notes-h" class="respond">
-  <h2 id="notes-h"><span class="n">05</span>Anything else?</h2>
+  <h2 id="notes-h"><span class="n">04</span>Anything else?</h2>
   <p class="lead">Ideas, questions, a date that's changed, something you'd love to try. It comes straight to me.</p>
   <div class="panel" style="display:grid;gap:12px">
     <label for="gen-note">Your note<textarea id="gen-note" placeholder="e.g. We've added a gig on 31 January"></textarea></label>
@@ -444,19 +427,6 @@ html{scroll-behavior:smooth}
     cards.appendChild(c);
   });
 
-  /* three minutes for me */
-  (function(){
-    var qs = [["qj-menu","Set menu price"],["qj-tony","Tony Jags"],["qj-pairings","Gin pairings"],["qj-val","Sunday 14 Feb"],["qj-stay","Jaguar Stay bookings"],["qj-spend","Spend per head"],["qj-new","Anything new"]];
-    var btn = document.getElementById('qa-send'), qerr = document.getElementById('qa-err');
-    btn.addEventListener('click', async function(){
-      var parts = qs.map(function(x){ var v = document.getElementById(x[0]).value.trim(); return v ? x[1] + ': ' + v : ''; }).filter(Boolean);
-      if (!parts.length){ qerr.textContent = 'Answer at least one first.'; return; }
-      btn.disabled = true; btn.textContent = 'Sending…';
-      if (await post('plan_note', 'questions-jan', {note: parts.join(' | ')}, qerr)) qs.forEach(function(x){ document.getElementById(x[0]).value = ''; });
-      btn.textContent = 'Send my answers'; btn.disabled = false;
-    });
-  })();
-
   /* plan and general notes */
   var planErr = document.getElementById('plan-err'), planNote = document.getElementById('plan-note');
   document.getElementById('plan-ok').addEventListener('click', async function(){
@@ -477,7 +447,7 @@ html{scroll-behavior:smooth}
   /* render responses */
   function render(){
     var mine = responses.filter(function(r){ return party === 'tse' || r.party === 'client'; });
-    [['plan-jan','hist-plan'],['general-jan','hist-general'],['questions-jan','hist-questions']].forEach(function(x){
+    [['plan-jan','hist-plan'],['general-jan','hist-general']].forEach(function(x){
       var hp = document.getElementById(x[1]); hp.innerHTML = '';
       withReplies(mine.filter(function(r){ return r.item === x[0]; }), x[0]).forEach(function(r){
         if (r.reply){ hp.appendChild(replyEl(r)); return; }
